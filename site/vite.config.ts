@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
+  base: process.env.GITHUB_ACTIONS ? '/megnum-design/' : '/',
   root: import.meta.dirname,
   plugins: [react()],
   resolve: {
