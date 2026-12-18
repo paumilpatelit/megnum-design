@@ -1,11 +1,8 @@
 {
-  "name": "@paumilpatelit/megnum-design",
+  "name": "megnum-design",
   "repository": {
     "type": "git",
     "url": "https://github.com/paumilpatelit/megnum-design.git"
-  },
-  "publishConfig": {
-    "registry": "https://npm.pkg.github.com"
   },
   "version": "0.1.0",
   "description": "Megnum Design — an easily updatable React UI wrapper built on top of Ant Design",
